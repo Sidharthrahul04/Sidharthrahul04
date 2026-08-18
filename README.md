@@ -17,7 +17,7 @@
 
 ## 🚀 About Me
 
-I'm an MCA graduate with a strong foundation in **Python, Java, SQL, Data Structures, Object-Oriented Programming, Flask, and REST APIs**.
+I'm an MCA graduate with a strong foundation in **Python, Java, SQL, Data Structures, Object-Oriented Programming, Django, and REST APIs**.
 
 I enjoy building end-to-end applications that connect backend logic, databases, APIs, and practical user-facing functionality.
 
